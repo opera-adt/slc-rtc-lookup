@@ -2,7 +2,9 @@
 
 This log tracks missing RTC-S1 products over time.
 
-2026-12-09 to 2026-12-11: 
+
+---
+
  
 
 SLC IDs with missing RTC-S1 (0/1473): None 
